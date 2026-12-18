@@ -1,0 +1,9 @@
+cd labs
+git checkout -b lab5
+# скопіюйте папку lab5/ у проєкт, додайте посилання в labs/index.html
+git add .
+git commit -m "lab5: header#hero_container, CSS box model"
+git checkout main          # або master
+git merge lab5
+git push origin main
+# GitHub Pages: Settings -> Pages -> Deploy from branch -> main / (root)
